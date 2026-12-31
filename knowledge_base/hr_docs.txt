@@ -1,0 +1,16 @@
+# HR Documentation
+
+1. Employee Working Hours
+Employees must work 8 hours per day, Monday to Friday. Standard office timings are 9:00 AM to 6:00 PM.
+
+2. Work From Home
+Employees can request work from home with prior approval from their reporting manager.
+
+3. Attendance Policy
+Employees must mark their attendance through the company's attendance portal every working day.
+
+4. Salary Payment
+Monthly salaries are credited to employee bank accounts on the last working day of each month.
+
+5. Employee Support
+For salary, attendance, or workplace-related queries, employees can contact the HR department.

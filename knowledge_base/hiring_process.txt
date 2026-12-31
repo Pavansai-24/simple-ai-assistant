@@ -1,0 +1,15 @@
+# Hiring Process
+
+The company hiring process consists of five stages.
+
+1. Resume Screening: The HR team reviews candidate resumes and shortlists suitable applicants.
+
+2. Online Assessment: Candidates complete aptitude, logical reasoning, and programming tests.
+
+3. Technical Interview: Candidates are evaluated on Python, SQL, DSA, OOPs, and project knowledge.
+
+4. HR Interview: The HR team discusses salary expectations, communication skills, and joining availability.
+
+5. Final Selection: Selected candidates receive an offer letter through email.
+
+Candidates can contact the HR department for application status updates.

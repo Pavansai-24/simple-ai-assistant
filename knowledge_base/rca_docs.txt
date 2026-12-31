@@ -1,0 +1,19 @@
+# Root Cause Analysis (RCA) Documentation
+
+1. Issue Identification
+The application experienced unexpected downtime, preventing users from accessing the service.
+
+2. Root Cause
+The downtime occurred due to a database connection failure.
+
+3. Impact Analysis
+Users were unable to log in or access application features during the outage.
+
+4. Corrective Action
+The technical team restarted the database service and restored application connectivity.
+
+5. Preventive Measures
+Database monitoring and automated health checks were implemented to detect future failures.
+
+6. Final Status
+The application is operational, and the issue has been resolved.

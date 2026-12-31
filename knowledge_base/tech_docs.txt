@@ -1,0 +1,22 @@
+# Technical Documentation
+
+1. System Overview
+The company application is built using Python and uses a MySQL database for storing information.
+
+2. Backend
+The backend handles business logic, user authentication, and API requests.
+
+3. Database
+MySQL stores employee details, login credentials, and application records.
+
+4. API Integration
+REST APIs allow communication between the frontend and backend services.
+
+5. Security
+The application uses authentication and role-based access control to protect user data.
+
+6. Maintenance
+Developers regularly monitor application performance, fix bugs, and release updates.
+
+7. Support
+Technical issues can be reported to the IT support team.
